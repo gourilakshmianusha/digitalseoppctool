@@ -1,0 +1,7 @@
+{
+  "name": "Digital Tool",
+  "description": "An end-to-end digital marketing audit tool for SEO, AEO, and PPC optimization. Leverage Gemini 3 Pro to analyze your digital presence, identify gaps in AI-readiness, and optimize your ad spend with data-driven insights.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
